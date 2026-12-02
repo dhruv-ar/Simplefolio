@@ -48,8 +48,13 @@ A recorded walkthrough of the app on live data is in `docs/plainly-walkthrough.m
 - **Simplest, everything on Render:** New > Blueprint, pick this repository,
   Apply. `render.yaml` creates the API and the website and connects them. The
   public address is the `plainly` service. (Not yet tried on Render itself.)
-- **Or the website on Vercel:** import the repository, set Root Directory to
-  `web`, and add the environment variable `API_URL` with the API's address.
+- **Or everything on Vercel (two projects from this one repository):**
+  1. API: import the repository, set Root Directory to `api`, deploy.
+     Vercel runs the FastAPI app from `api/index.py` (Python 3.12).
+  2. Website: import the repository again, set Root Directory to `web`, add the
+     environment variable `API_URL` with the API project's address
+     (for example `https://plainly-api.vercel.app`), deploy. If you change
+     `API_URL` later, redeploy, because it is read at build time.
 - Free hosting sleeps when idle, so the first visit after a quiet spell can take
   about a minute.
 - Yahoo Finance rate-limits cloud servers. When it refuses company details the
