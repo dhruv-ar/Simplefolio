@@ -1,7 +1,7 @@
 # Render blueprint: one click sets up both halves of Plainly.
 # In Render: New > Blueprint > pick this repository > Apply.
 # The public website is the "plainly" service; it talks to "plainly-api"
-# over Render's private network.
+# at its public address (free services have no private network).
 services:
   - type: web
     name: plainly-api
@@ -27,8 +27,9 @@ services:
     envVars:
       - key: NODE_VERSION
         value: 22.12.0
+      # Free Render services cannot talk over the private network, so the site
+      # calls the API at its public address. If Render gives plainly-api a
+      # different address (shown at the top of its page), change this value
+      # under plainly > Environment and redeploy.
       - key: API_URL
-        fromService:
-          type: web
-          name: plainly-api
-          property: hostport
+        value: https://plainly-api.onrender.com
