@@ -1,0 +1,312 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Plainly design tokens
+   Light = white, dark = near-black. Dark follows the system setting.
+   Raw status hexes (--green, --amber, ...) are for fills and strokes only.
+   Text on a surface uses the *-text variants, which pass WCAG AA (4.5:1)
+   on --bg, --bg-subtle and on the matching *-tint background.
+   --------------------------------------------------------------------------- */
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --bg-subtle: #f5f5f7;
+  --surface: #ffffff;
+  --surface-2: #f5f5f7;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.16);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
+  --pop-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 16px 40px rgba(0, 0, 0, 0.12);
+
+  --text: #1d1d1f;
+  --text-2: #515154;
+  --text-3: #6e6e73;
+
+  /* fills and strokes */
+  --green: #34c759;
+  --lightgreen: #8acb3b;
+  --amber: #ff9f0a;
+  --red: #ff3b30;
+  --blue: #0a84ff;
+  --gray: #8e8e93;
+
+  /* text on surfaces (AA) */
+  --green-text: #1b7a36;
+  --lightgreen-text: #4a7a12;
+  --amber-text: #935700;
+  --red-text: #c5221a;
+  --blue-text: #0066cc;
+  --gray-text: #636366;
+
+  /* soft backgrounds for pills and bands */
+  --tint-strength: 14%;
+  --green-tint: color-mix(in srgb, var(--green) var(--tint-strength), var(--surface));
+  --lightgreen-tint: color-mix(in srgb, var(--lightgreen) var(--tint-strength), var(--surface));
+  --amber-tint: color-mix(in srgb, var(--amber) var(--tint-strength), var(--surface));
+  --red-tint: color-mix(in srgb, var(--red) var(--tint-strength), var(--surface));
+  --blue-tint: color-mix(in srgb, var(--blue) var(--tint-strength), var(--surface));
+  --gray-tint: color-mix(in srgb, var(--gray) var(--tint-strength), var(--surface));
+
+  /* charts */
+  --chart-grid: rgba(0, 0, 0, 0.07);
+  --chart-track: rgba(0, 0, 0, 0.07);
+  --chart-compare: #a1a1a6;
+  --chart-ink: #1d1d1f;
+  --chart-label: #6e6e73;
+
+  --card-radius: 22px;
+  --focus: #0a84ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0b0d;
+    --bg-subtle: #121214;
+    --surface: #17171a;
+    --surface-2: #1f1f23;
+    --border: rgba(255, 255, 255, 0.09);
+    --border-strong: rgba(255, 255, 255, 0.2);
+    --card-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    --pop-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+
+    --text: #f5f5f7;
+    --text-2: #b0b0b6;
+    --text-3: #98989f;
+
+    --green-text: #30d158;
+    --lightgreen-text: #a8de5a;
+    --amber-text: #ffb340;
+    --red-text: #ff6961;
+    --blue-text: #5aaeff;
+    --gray-text: #aeaeb2;
+
+    --tint-strength: 18%;
+
+    --chart-grid: rgba(255, 255, 255, 0.09);
+    --chart-track: rgba(255, 255, 255, 0.1);
+    --chart-compare: #7c7c82;
+    --chart-ink: #f5f5f7;
+    --chart-label: #98989f;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-ink-3: var(--text-3);
+
+  --color-green: var(--green);
+  --color-lightgreen: var(--lightgreen);
+  --color-amber: var(--amber);
+  --color-red: var(--red);
+  --color-blue: var(--blue);
+  --color-gray: var(--gray);
+
+  --color-green-text: var(--green-text);
+  --color-lightgreen-text: var(--lightgreen-text);
+  --color-amber-text: var(--amber-text);
+  --color-red-text: var(--red-text);
+  --color-blue-text: var(--blue-text);
+  --color-gray-text: var(--gray-text);
+
+  --color-green-tint: var(--green-tint);
+  --color-lightgreen-tint: var(--lightgreen-tint);
+  --color-amber-tint: var(--amber-tint);
+  --color-red-tint: var(--red-tint);
+  --color-blue-tint: var(--blue-tint);
+  --color-gray-tint: var(--gray-tint);
+
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", var(--font-inter), "Inter",
+    system-ui, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-card: var(--card-radius);
+  --shadow-card: var(--card-shadow);
+  --shadow-pop: var(--pop-shadow);
+
+  --container-page: 980px;
+}
+
+html {
+  font-size: 17px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.47;
+  letter-spacing: -0.011em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--blue) 28%, transparent);
+}
+
+/* ---- Type ---------------------------------------------------------------- */
+@utility headline-hero {
+  font-size: clamp(2.35rem, 7vw, 3.76rem); /* 40px to 64px */
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+@utility headline-1 {
+  font-size: clamp(1.88rem, 5vw, 2.82rem); /* 32px to 48px */
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+@utility headline-2 {
+  font-size: clamp(1.41rem, 3.4vw, 1.88rem); /* 24px to 32px */
+  line-height: 1.15;
+  font-weight: 650;
+  letter-spacing: -0.024em;
+}
+@utility headline-3 {
+  font-size: 1.18rem; /* 20px */
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+}
+@utility eyebrow {
+  font-size: 0.76rem; /* 13px */
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+@utility text-small {
+  font-size: 0.88rem; /* 15px */
+  line-height: 1.4;
+}
+@utility text-caption {
+  font-size: 0.76rem; /* 13px */
+  line-height: 1.35;
+}
+/* Prices and anything that changes while you watch it */
+@utility tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings:
+    "tnum" 1,
+    "lnum" 1;
+}
+
+/* ---- Skeleton shimmer ---------------------------------------------------- */
+@keyframes plainly-shimmer {
+  from {
+    background-position: 180% 0;
+  }
+  to {
+    background-position: -80% 0;
+  }
+}
+.skeleton {
+  background-color: var(--surface-2);
+  background-image: linear-gradient(
+    100deg,
+    transparent 30%,
+    color-mix(in srgb, var(--text) 6%, transparent) 50%,
+    transparent 70%
+  );
+  background-size: 220% 100%;
+  background-repeat: no-repeat;
+  animation: plainly-shimmer 1.4s ease-in-out infinite;
+}
+
+/* ---- Reveal on scroll ---------------------------------------------------- */
+.reveal {
+  transition:
+    opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal[data-reveal="hidden"] {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+/* ---- Wave idle motion ---------------------------------------------------- */
+@keyframes plainly-wave {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-1 * var(--wave-shift, 40px)));
+  }
+}
+
+/* ---- Full-screen chart dialog -------------------------------------------- */
+dialog.chart-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--bg);
+  color: var(--text);
+  overflow-y: auto;
+}
+dialog.chart-dialog::backdrop {
+  background: var(--bg);
+}
+dialog.chart-dialog[open] {
+  animation: plainly-dialog-in 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes plainly-dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---- Reduced motion ------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .skeleton {
+    animation: none;
+    background-image: none;
+  }
+  .reveal {
+    transition: none;
+  }
+  .reveal[data-reveal="hidden"] {
+    opacity: 1;
+    transform: none;
+  }
+  dialog.chart-dialog[open] {
+    animation: none;
+  }
+  .wave-anim {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "generated_at": "2026-11-25T08:44:10+00:00",
+  "stocks": 62,
+  "limits": [
+    "The stock list is today's large companies, so it leaves out companies that failed or shrank. That flatters past returns.",
+    "The score test covers the three price-based vital signs (45% of the score). Free data does not go back far enough to replay Price tag and Business health.",
+    "Past patterns can stop working. None of this makes any result certain."
+  ],
+  "forecast": {
+    "results": [
+      {
+        "horizon_days": 21,
+        "method": "bootstrap",
+        "forecasts": 7056,
+        "stocks": 62,
+        "inside_80_range": 0.8001700680272109,
+        "inside_50_range": 0.4923469387755102,
+        "error": 0.02477842222790726,
+        "ended_higher": 0.5856009070294784,
+        "average_chance_higher_given": 0.5374742063492063
+      },
+      {
+        "horizon_days": 21,
+        "method": "fhs",
+        "forecasts": 7056,
+        "stocks": 62,
+        "inside_80_range": 0.7970521541950113,
+        "inside_50_range": 0.49489795918367346,
+        "error": 0.02479474227359758,
+        "ended_higher": 0.5856009070294784,
+        "average_chance_higher_given": 0.546829294217687
+      },
+      {
+        "horizon_days": 21,
+        "method": "gbm",
+        "forecasts": 7056,
+        "stocks": 62,
+        "inside_80_range": 0.8302154195011338,
+        "inside_50_range": 0.5447845804988662,
+        "error": 0.02503795780737065,
+        "ended_higher": 0.5856009070294784,
+        "average_chance_higher_given": 0.5214310187606203
+      },
+      {
+        "horizon_days": 63,
+        "method": "bootstrap",
+        "forecasts": 2313,
+        "stocks": 62,
+        "inside_80_range": 0.8110678772157371,
+        "inside_50_range": 0.5049718979680069,
+        "error": 0.041024223496789566,
+        "ended_higher": 0.6230004323389537,
+        "average_chance_higher_given": 0.547104626026805
+      },
+      {
+        "horizon_days": 63,
+        "method": "fhs",
+        "forecasts": 2313,
+        "stocks": 62,
+        "inside_80_range": 0.8127972330306961,
+        "inside_50_range": 0.4980544747081712,
+        "error": 0.04067943339155279,
+        "ended_higher": 0.6230004323389537,
+        "average_chance_higher_given": 0.5657006052745351
+      },
+      {
+        "horizon_days": 63,
+        "method": "gbm",
+        "forecasts": 2313,
+        "stocks": 62,
+        "inside_80_range": 0.8413316039775184,
+        "inside_50_range": 0.5438824038045827,
+        "error": 0.04136764429549189,
+        "ended_higher": 0.6230004323389537,
+        "average_chance_higher_given": 0.5348924205466454
+      }
+    ]
+  },
+  "score": {
+    "covers": [
+      "track_record",
+      "momentum",
+      "bumpiness"
+    ],
+    "share_of_score": 0.44999999999999996,
+    "first_month": "2017-12",
+    "last_month": "2026-07",
+    "stocks": 62,
+    "horizons": [
+      {
+        "months": 3,
+        "observations": 6122,
+        "months_tested": 104,
+        "average_extra_return_vs_market": {
+          "high": 0.014500305233111311,
+          "middle": 0.014020832640632886,
+          "low": 0.010463837813843326
+        },
+        "beat_the_market_share": {
+          "high": 0.5098039215686274,
+          "middle": 0.4955044955044955,
+          "low": 0.48653846153846153
+        },
+        "high_minus_low": 0.0038825981428132214,
+        "high_beat_low_share_of_months": 0.5480769230769231,
+        "t_stat": 0.24271751361239985
+      },
+      {
+        "months": 6,
+        "observations": 5936,
+        "months_tested": 101,
+        "average_extra_return_vs_market": {
+          "high": 0.02981599361020668,
+          "middle": 0.03145783301341112,
+          "low": 0.02378833476683675
+        },
+        "beat_the_market_share": {
+          "high": 0.5042994436014163,
+          "middle": 0.4819773429454171,
+          "low": 0.4823996033713436
+        },
+        "high_minus_low": 0.005319874289722654,
+        "high_beat_low_share_of_months": 0.5346534653465347,
+        "t_stat": 0.13540601813132078
+      },
+      {
+        "months": 12,
+        "observations": 5564,
+        "months_tested": 95,
+        "average_extra_return_vs_market": {
+          "high": 0.04090752290058452,
+          "middle": 0.06778906841651122,
+          "low": 0.11319304921858496
+        },
+        "beat_the_market_share": {
+          "high": 0.48730415991356024,
+          "middle": 0.49396267837541163,
+          "low": 0.49338974087784243
+        },
+        "high_minus_low": -0.07243436262944586,
+        "high_beat_low_share_of_months": 0.3473684210526316,
+        "t_stat": -1.0428286538089242
+      }
+    ]
+  },
+  "valuation": {
+    "stocks": 62,
+    "with_estimate": 45,
+    "skipped": {
+      "financial": 11,
+      "negative_fcf": 3,
+      "no_value": 2,
+      "debt_heavy": 1
+    },
+    "median_price_vs_estimate": 0.2311760359720505,
+    "middle_half_from": -0.10039101106571457,
+    "middle_half_to": 0.9191426727634568,
+    "rank_agreement_with_analyst_targets": 0.43399209486166,
+    "labels": {
+      "Cheap": 22,
+      "Fair": 18,
+      "Very pricey": 15,
+      "Pricey": 7
+    }
+  }
+}

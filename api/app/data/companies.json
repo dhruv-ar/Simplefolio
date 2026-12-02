@@ -1,0 +1,242 @@
+{
+  "NVDA": {
+    "name": "NVIDIA",
+    "does": "Designs the chips that power AI and video games."
+  },
+  "AAPL": {
+    "name": "Apple",
+    "does": "Makes the iPhone, Mac and iPad, and sells apps and services for them."
+  },
+  "MSFT": {
+    "name": "Microsoft",
+    "does": "Makes Windows and Office, and rents out computing power to businesses."
+  },
+  "AMZN": {
+    "name": "Amazon",
+    "does": "Runs the biggest online store and rents out computing power to businesses."
+  },
+  "GOOGL": {
+    "name": "Alphabet",
+    "does": "Owns Google Search, YouTube and Android, and earns most of its money from ads."
+  },
+  "GOOG": {
+    "name": "Alphabet",
+    "does": "Owns Google Search, YouTube and Android, and earns most of its money from ads."
+  },
+  "META": {
+    "name": "Meta",
+    "does": "Owns Facebook, Instagram and WhatsApp, and earns its money from ads."
+  },
+  "TSLA": {
+    "name": "Tesla",
+    "does": "Makes electric cars and batteries."
+  },
+  "AVGO": {
+    "name": "Broadcom",
+    "does": "Makes chips for networks and phones, and sells business software."
+  },
+  "AMD": {
+    "name": "AMD",
+    "does": "Designs chips for computers, game consoles and AI."
+  },
+  "INTC": {
+    "name": "Intel",
+    "does": "Designs and makes the processor chips inside many computers."
+  },
+  "NFLX": {
+    "name": "Netflix",
+    "does": "Streams movies and TV shows to subscribers around the world."
+  },
+  "DIS": {
+    "name": "Disney",
+    "does": "Makes movies and TV, and runs theme parks and Disney+."
+  },
+  "JPM": {
+    "name": "JPMorgan Chase",
+    "does": "The largest US bank. Holds deposits, makes loans and helps companies raise money."
+  },
+  "BAC": {
+    "name": "Bank of America",
+    "does": "A large US bank that holds deposits and makes loans."
+  },
+  "WFC": {
+    "name": "Wells Fargo",
+    "does": "A large US bank that holds deposits and makes loans."
+  },
+  "GS": {
+    "name": "Goldman Sachs",
+    "does": "Helps companies raise money and trades stocks and bonds."
+  },
+  "V": {
+    "name": "Visa",
+    "does": "Runs the network that processes card payments around the world."
+  },
+  "MA": {
+    "name": "Mastercard",
+    "does": "Runs a network that processes card payments around the world."
+  },
+  "PYPL": {
+    "name": "PayPal",
+    "does": "Lets people and shops send and receive money online."
+  },
+  "BRK-B": {
+    "name": "Berkshire Hathaway",
+    "does": "Warren Buffett's company. Owns insurers, railroads and big stakes in other companies."
+  },
+  "WMT": {
+    "name": "Walmart",
+    "does": "Runs the largest chain of discount stores and supermarkets."
+  },
+  "COST": {
+    "name": "Costco",
+    "does": "Runs members-only warehouse stores that sell in bulk at low prices."
+  },
+  "TGT": {
+    "name": "Target",
+    "does": "Runs a chain of general stores across the United States."
+  },
+  "HD": {
+    "name": "Home Depot",
+    "does": "Sells tools and building supplies for home improvement."
+  },
+  "NKE": {
+    "name": "Nike",
+    "does": "Designs and sells athletic shoes and clothing."
+  },
+  "SBUX": {
+    "name": "Starbucks",
+    "does": "Runs coffee shops around the world."
+  },
+  "MCD": {
+    "name": "McDonald's",
+    "does": "Runs and franchises fast-food restaurants around the world."
+  },
+  "KO": {
+    "name": "Coca-Cola",
+    "does": "Sells soft drinks around the world."
+  },
+  "PEP": {
+    "name": "PepsiCo",
+    "does": "Sells soft drinks and snacks like Pepsi, Gatorade and Lay's."
+  },
+  "PG": {
+    "name": "Procter & Gamble",
+    "does": "Makes household brands like Tide, Pampers and Gillette."
+  },
+  "JNJ": {
+    "name": "Johnson & Johnson",
+    "does": "Makes medicines and medical devices."
+  },
+  "PFE": {
+    "name": "Pfizer",
+    "does": "Develops and sells medicines and vaccines."
+  },
+  "LLY": {
+    "name": "Eli Lilly",
+    "does": "Develops medicines, including popular diabetes and weight-loss drugs."
+  },
+  "UNH": {
+    "name": "UnitedHealth",
+    "does": "The largest US health insurer. Also runs clinics and pharmacy services."
+  },
+  "XOM": {
+    "name": "ExxonMobil",
+    "does": "Finds, pumps and refines oil and gas."
+  },
+  "CVX": {
+    "name": "Chevron",
+    "does": "Finds, pumps and refines oil and gas."
+  },
+  "BA": {
+    "name": "Boeing",
+    "does": "Builds passenger jets and military aircraft."
+  },
+  "F": {
+    "name": "Ford",
+    "does": "Makes cars and trucks, including the F-150."
+  },
+  "GM": {
+    "name": "General Motors",
+    "does": "Makes cars and trucks under Chevrolet, GMC and Cadillac."
+  },
+  "UBER": {
+    "name": "Uber",
+    "does": "Runs an app for rides and food delivery."
+  },
+  "ABNB": {
+    "name": "Airbnb",
+    "does": "Runs a website where people rent out homes to travelers."
+  },
+  "SHOP": {
+    "name": "Shopify",
+    "does": "Sells software that lets businesses run online stores."
+  },
+  "PLTR": {
+    "name": "Palantir",
+    "does": "Sells data-analysis software to governments and companies."
+  },
+  "CRM": {
+    "name": "Salesforce",
+    "does": "Sells software that helps companies manage their customers."
+  },
+  "ADBE": {
+    "name": "Adobe",
+    "does": "Makes creative software like Photoshop and Acrobat."
+  },
+  "ORCL": {
+    "name": "Oracle",
+    "does": "Sells database software and rents out computing power to businesses."
+  },
+  "IBM": {
+    "name": "IBM",
+    "does": "Sells business software, consulting and large computers."
+  },
+  "CSCO": {
+    "name": "Cisco",
+    "does": "Makes the equipment that connects computers to networks and the internet."
+  },
+  "QCOM": {
+    "name": "Qualcomm",
+    "does": "Designs the chips that connect phones to mobile networks."
+  },
+  "MU": {
+    "name": "Micron",
+    "does": "Makes memory chips for computers, phones and data centers."
+  },
+  "COIN": {
+    "name": "Coinbase",
+    "does": "Runs an exchange where people trade cryptocurrencies."
+  },
+  "SNAP": {
+    "name": "Snap",
+    "does": "Runs the Snapchat app and earns its money from ads."
+  },
+  "RIVN": {
+    "name": "Rivian",
+    "does": "Makes electric trucks and SUVs."
+  },
+  "T": {
+    "name": "AT&T",
+    "does": "Sells mobile phone and home internet service."
+  },
+  "VZ": {
+    "name": "Verizon",
+    "does": "Sells mobile phone and home internet service."
+  },
+  "SPY": {
+    "name": "S&P 500 (SPY)",
+    "does": "A fund that owns small pieces of 500 of the largest US companies."
+  },
+  "VOO": {
+    "name": "S&P 500 (VOO)",
+    "does": "A fund that owns small pieces of 500 of the largest US companies."
+  },
+  "QQQ": {
+    "name": "Nasdaq-100 (QQQ)",
+    "does": "A fund that owns 100 of the largest companies on the Nasdaq exchange, mostly technology."
+  },
+  "TSM": {
+    "name": "TSMC",
+    "does": "Makes chips designed by other companies, including Apple and NVIDIA."
+  }
+}

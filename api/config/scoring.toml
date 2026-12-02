@@ -1,0 +1,66 @@
+# Plainly scoring configuration.
+# Everything that shapes the score and verdict lives here, so it can be
+# reviewed and tuned without touching code.
+
+[weights]
+# How much each vital sign counts toward the 0-100 Plainly Score. Must sum to 1.
+price_tag = 0.30
+business_health = 0.25
+momentum = 0.20
+track_record = 0.15
+bumpiness = 0.10
+
+[status_thresholds]
+# Vital-sign score needed for each status word (Strong / Good / Mixed / Weak).
+strong = 75
+good = 55
+mixed = 35
+
+[verdict_thresholds]
+# Plainly Score needed for each verdict before the overrides below apply.
+attractive = 70
+fair = 55
+wait = 40
+
+[valuation]
+equity_risk_premium = 0.055      # extra yearly return investors expect from stocks
+terminal_growth = 0.025          # long-run growth after the projected years
+# Years of projected cash flow. The original brief said 5; testing on 62 large
+# companies showed 10 (growth fading the whole way) agrees far better with
+# analyst price targets (rank correlation 0.45 vs 0.28), so 10 is the default.
+projection_years = 10
+growth_floor = -0.10             # first-year growth is clipped to this range
+growth_cap = 0.40
+wacc_floor = 0.07
+wacc_cap = 0.13
+debt_heavy_share = 0.60          # skip the DCF when net debt exceeds this share of business value
+pe_history_cap = 75.0            # P/E readings above this mean "profits were tiny", so they are capped
+default_tax_rate = 0.21
+dcf_weight = 0.40                # blend of DCF vs relative valuation
+relative_weight = 0.60
+# Blended premium (price vs estimated worth) cut-offs for the label.
+cheap_below = -0.15
+fair_below = 0.15
+pricey_below = 0.50
+
+[bumpiness]
+# Yearly volatility cut-offs for Calm / Normal / Bumpy / Very bumpy.
+calm_below = 0.18
+normal_below = 0.30
+bumpy_below = 0.50
+
+[forecast]
+paths = 10000
+sample_paths = 20
+drift_floor = 0.03
+drift_cap = 0.14
+bootstrap_block_days = 10
+# Cap on how much one day's move can lift tomorrow's volatility forecast, in
+# standard deviations. Tested on 63 stocks: 3 beat no cap at 1 and 3 months.
+shock_cap = 3.0
+
+[ml]
+# The direction model only influences the score if it beats chance by this
+# many percentage points out of sample. Otherwise it gets zero weight.
+min_edge_over_chance = 0.03
+max_weight = 0.05
